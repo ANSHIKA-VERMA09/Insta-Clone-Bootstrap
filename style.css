@@ -1,0 +1,413 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Oswald:wght@200..700&family=Quattrocento:wght@400;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    color-scheme: light;
+    font-family: 'Roboto', sans-serif;
+    background: #fafafa;
+    color: #151515;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    min-height: 100%;
+}
+
+body {
+    background: #fafafa;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: #0095f6;
+    text-decoration: none;
+}
+
+button, input {
+    font: inherit;
+}
+
+.app-shell {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr) 320px;
+    gap: 24px;
+    min-height: 100vh;
+    padding: 24px;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+.sidebar,
+.right-panel,
+.post-card {
+    background: #fff;
+    border: 1px solid #e6e6e6;
+    border-radius: 28px;
+}
+
+.sidebar {
+    padding: 32px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    position: sticky;
+    top: 24px;
+    align-self: start;
+}
+
+.sidebar-brand img {
+    width: 140px;
+}
+
+.sidebar-nav ul {
+    list-style: none;
+    display: grid;
+    gap: 14px;
+}
+
+.sidebar-nav li {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 12px 14px;
+    border-radius: 18px;
+    transition: background 0.2s ease;
+    cursor: pointer;
+}
+
+.sidebar-nav li:hover {
+    background: #f7f7f7;
+}
+
+.sidebar-nav li img {
+    width: 20px;
+    height: 20px;
+}
+
+.sidebar-nav li span {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.feed {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.stories-section {
+    display: flex;
+    gap: 18px;
+    padding: 22px 20px;
+    background: #fff;
+    border: 1px solid #e6e6e6;
+    border-radius: 28px;
+    overflow-x: auto;
+}
+
+.story-card {
+    min-width: 86px;
+    text-align: center;
+    font-size: 13px;
+    color: #262626;
+}
+
+.story-ring {
+    width: 86px;
+    height: 86px;
+    border-radius: 50%;
+    padding: 4px;
+    background: linear-gradient(135deg, #feda75, #d62976, #962fbf, #4f5bd5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 10px;
+}
+
+.story-ring img {
+    width: 74px;
+    height: 74px;
+    border-radius: 50%;
+    background: #fff;
+    padding: 3px;
+}
+
+.story-card p {
+    margin-top: 6px;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.post-card {
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.post-user {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.post-user img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+}
+
+.post-user div p {
+    margin: 0;
+}
+
+.post-username {
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.post-time {
+    font-size: 13px;
+    color: #8e8e8e;
+}
+
+.post-actions {
+    font-size: 22px;
+    color: #262626;
+}
+
+.post-image img {
+    width: 100%;
+    border-radius: 24px;
+    object-fit: cover;
+}
+
+.post-actions-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding-top: 10px;
+}
+
+.post-actions-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.icon-btn {
+    width: 38px;
+    height: 38px;
+    border: none;
+    background: transparent;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border-radius: 50%;
+    transition: background 0.2s ease;
+}
+
+.icon-btn:hover {
+    background: #f7f7f7;
+}
+
+.icon-btn img {
+    width: 22px;
+    height: 22px;
+}
+
+.icon-bookmark {
+    font-size: 18px;
+}
+
+.post-stats {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding-top: 6px;
+}
+
+.likes-count,
+.post-caption,
+.view-comments,
+.see-translation {
+    font-size: 14px;
+    color: #262626;
+}
+
+.post-caption {
+    line-height: 1.45;
+}
+
+.post-caption .post-username {
+    font-weight: 700;
+    margin-right: 8px;
+}
+
+.see-translation,
+.view-comments {
+    display: inline-block;
+    color: #8e8e8e;
+}
+
+.view-comments {
+    font-weight: 600;
+}
+
+.post-comment-input {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 10px;
+    border-top: 1px solid #efefef;
+    margin-top: 10px;
+}
+
+.post-comment-input input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    color: #262626;
+    background: transparent;
+}
+
+.post-comment-input input::placeholder {
+    color: #8e8e8e;
+}
+
+.comment-post {
+    border: none;
+    background: transparent;
+    color: #0095f6;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.right-panel {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    position: sticky;
+    top: 24px;
+    align-self: start;
+}
+
+.profile-panel,
+.suggestions-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.profile-info {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.profile-info img {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+}
+
+.profile-name {
+    font-weight: 700;
+}
+
+.profile-handle {
+    font-size: 13px;
+    color: #8e8e8e;
+}
+
+.profile-switch {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.suggestions-header span {
+    font-weight: 700;
+    color: #8e8e8e;
+}
+
+.suggestions-list {
+    list-style: none;
+    display: grid;
+    gap: 16px;
+    padding: 0;
+    margin: 0;
+}
+
+.suggestion-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+}
+
+.suggestion-item img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.suggestion-info {
+    flex: 1;
+}
+
+.suggestion-name {
+    font-weight: 700;
+}
+
+.suggestion-meta {
+    font-size: 13px;
+    color: #8e8e8e;
+}
+
+.suggestion-action {
+    font-size: 13px;
+    font-weight: 700;
+    color: #0095f6;
+}
+
+.footer-links {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #8e8e8e;
+}
+
+.footer-copy {
+    font-size: 12px;
+    color: #8e8e8e;
+}
+
+@media (max-width: 1160px) {
+    .app-shell {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar,
+    .right-panel {
+        position: static;
+    }
+}
